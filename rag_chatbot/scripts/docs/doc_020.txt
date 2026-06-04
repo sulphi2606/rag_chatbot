@@ -1,0 +1,1 @@
+Q: If a policy document is updated, should 'End of Policy Document' be moved to the new end? A: Yes, if a policy document is updated with new sections or amendments, the 'End of Policy Document' marker should be placed at the new conclusion to accurately reflect the end of the content.
